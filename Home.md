@@ -1,4 +1,4 @@
-_**Note: This wiki is currently a work in progress as I get the content up.**_
+_**Note: This wiki is currently a work in progress.**_
 
 ## Introduction
 This Wiki will attempt to explain how various Big Data stack components can be used together to get a Twitter feed publishing into a Kafka Topic, and in return, getting it read and processed by a Spark Streaming application.
