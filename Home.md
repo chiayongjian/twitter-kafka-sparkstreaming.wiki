@@ -1,5 +1,5 @@
 ## Introduction
-This Wiki will attempt to explain how various Big Data stack components can be used together to get a Twitter feed publishing into a Kafka Topic, and in return, getting it read and processed by a Spark Streaming application.
+This Wiki will share on how to get a sample Apache Spark Streaming application to work. A Twitter feed will be used to send messages into a Kafka Topic, and in return, getting it read and processed by a Spark Streaming application.
 
 _The guide can be followed by the numbered steps in the pages list on the right of this page._
 
@@ -17,7 +17,7 @@ Technologies used:
 * [Jupyter Notebook](http://jupyter.org)
 
 ## Credits
-This work is not solely my own - various websites, tutorials, and individuals were helpful in my discovery process. They are as follows:
+This work is not solely my own - various websites, tutorials, and individuals were helpful in the entire process. They are as follows:
 1. [Mining Twitter Data with Python (Part 1: Collecting data)](https://marcobonzanini.com/2015/03/02/mining-twitter-data-with-python-part-1/comment-page-1/) by Marco Bonzanini 
 2. [Getting Started with Spark Streaming, Python, and Kafka](https://www.rittmanmead.com/blog/2017/01/getting-started-with-spark-streaming-with-python-and-kafka/) by Robin Moffatt
 3. [Run Jupyter Notebook and JupyterHub on Amazon EMR](https://aws.amazon.com/blogs/big-data/running-jupyter-notebook-and-jupyterhub-on-amazon-emr/) by Tom Zeng
