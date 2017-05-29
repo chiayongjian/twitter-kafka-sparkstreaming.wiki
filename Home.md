@@ -23,7 +23,7 @@ This work is not solely my own - various websites, tutorials, and individuals we
 1. [Mining Twitter Data with Python (Part 1: Collecting data)](https://marcobonzanini.com/2015/03/02/mining-twitter-data-with-python-part-1/comment-page-1/) by Marco Bonzanini 
 2. [Getting Started with Spark Streaming, Python, and Kafka](https://www.rittmanmead.com/blog/2017/01/getting-started-with-spark-streaming-with-python-and-kafka/) by Robin Moffatt
 3. [Run Jupyter Notebook and JupyterHub on Amazon EMR](https://aws.amazon.com/blogs/big-data/running-jupyter-notebook-and-jupyterhub-on-amazon-emr/) by Tom Zeng
-4. [Using Python 3.4 on EMR Spark Applications](https://aws.amazon.com/blogs/big-data/using-python-3-4-on-emr-spark-applications/) By Bruno Faria
+4. [Using Python 3.4 on EMR Spark Applications](https://aws.amazon.com/blogs/big-data/using-python-3-4-on-emr-spark-applications/) by Bruno Faria
 5. [Professor Andrew Koh](https://sis.smu.edu.sg/master-it-business/faculty-and-staff/mitb-instructors/andrew-koh-tze-ki)
 
 Other referenced work may appear in the pages of the guide.
