@@ -6,3 +6,4 @@ I am looking into the following areas for further exploration:
 1. Explore more into the capabilities of Apache Spark Streaming, particular in the pyspark Python library
 2. Build dashboard visualisations from Apache Spark Streaming's processing
 3. Explore other useful information from Twitter's jsons
+4. Investigate Apache Spark Streaming capabilities to read from beginning of a Kafka topic - currently it only reads fresh incoming messages.
