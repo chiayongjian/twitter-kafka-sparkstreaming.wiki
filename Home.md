@@ -27,3 +27,9 @@ This work is not solely my own - various websites, tutorials, and individuals we
 5. [Professor Andrew Koh](https://sis.smu.edu.sg/master-it-business/faculty-and-staff/mitb-instructors/andrew-koh-tze-ki)
 
 Other referenced work may appear in the pages of the guide.
+
+## Contact
+For any feedback or questions, you may contact me at this email address: 
+<pre>chia.yongjian [at] gmail.com</pre>
+
+Alternatively, you can raise an issue and I will look into it asap.
