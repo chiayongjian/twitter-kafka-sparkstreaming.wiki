@@ -4,7 +4,7 @@ This Wiki will share on how to get a sample Apache Spark Streaming application t
 _The guide can be followed by the numbered steps in the pages list on the right of this page._
 
 ## Motivation
-With this guide, I hope that it can give aspiring Big Data developers or hobbyists a kickstart and a boost of confidence in setting up a simple streaming application end to end (and hopefully to avoid many pitfalls I have encountered in the process).
+With this guide, I hope that it can give aspiring Big Data developers or hobbyists a kickstart and a boost of confidence in setting up a simple streaming application end to end by themselves (and hopefully to avoid many pitfalls I have encountered in the process).
 
 ## Technologies
 Cloud platform used:
