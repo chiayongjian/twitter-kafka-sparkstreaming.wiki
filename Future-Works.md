@@ -7,3 +7,4 @@ For future iterations, I am looking into the following areas for further explora
 2. Build dashboard visualisations from Apache Spark Streaming's processing
 3. Explore other useful information from Twitter's jsons
 4. Investigate Apache Spark Streaming capabilities to read from beginning of a Kafka topic - currently it only reads fresh incoming messages
+5. Explore the use of alternative cloud platforms - e.g. Google Cloud Platform, Microsoft Azure
